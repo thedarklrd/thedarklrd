@@ -1,4 +1,5 @@
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#A5BCB2}{i ~ hate}$ $\color{#B3959C}{it ~ in}$ $\color{#C7617D}{here}$
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#A5BCB2}{bmf ~ freely}$ $\color{#B3959C}{ ,i ~ really ~ need}$ &emsp;&emsp; $\color{#C7617D}{some}$
+$\color{#AB1953}{friends ~ cuh }$
 [![Untitled321-20261120234245.png](https://i.postimg.cc/RZBbz94w/Untitled321-20261120234245.png)](https://postimg.cc/Yhdx154S)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Workbench&size=12&pause=300&color=FF548DB7&background=2A0B14BC&width=435&lines=I+swear+it's+for+medical+research;Don't+be+nervous%2C;...+You+might+feel+a+little+prick.)](https://git.io/typing-svg)
 [![Untitled321-20261120234022.png](https://i.postimg.cc/L4QyhLRL/Untitled321-20261120234022.png)](https://postimg.cc/5jv5RHX2)
