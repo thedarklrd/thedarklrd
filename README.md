@@ -24,4 +24,6 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [⸊ဂဗ](https://theeeesunnnn.straw.page)
 
 [![Untitled332-20261127221450.png](https://i.postimg.cc/63ysFSrg/Untitled332-20261127221450.png)](https://postimg.cc/cgy5nF5B)
-&emsp;&emsp;&emsp; $\color{#FEE6EB}{HSR}$ $\color{#FFBDDC}{UID}$ $\color{#CF7AC9}{~ 620416911}$ &emsp;&emsp;&emsp; $\color{#51469E}{America}$ 
+&emsp;&emsp;&emsp;&emsp; $\color{#FFBDDC}{HSR}$ $\color{#7D61B9}{UID}$ $\color{#CF7AC9}{~ 620416911}$
+
+&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#9965BD}{America}$ $\color{#51469E}{server}$ 
