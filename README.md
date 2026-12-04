@@ -1,5 +1,5 @@
 [![Untitled332-20261127222145.png](https://i.postimg.cc/0ywz1WfZ/Untitled332-20261127222145.png)](https://postimg.cc/VJzfjF2b)
-[![Untitled327-20261127215201.png](https://i.postimg.cc/9f9FsDc1/Untitled327-20261127215201.png)](https://postimg.cc/cKsSn4g8)
+[![Untitled327-20261204200704.png](https://i.postimg.cc/g2ZqchNx/Untitled327-20261204200704.png)](https://postimg.cc/sM3ZwMFz)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=17&duration=3000&pause=30&color=FFB7D8&background=211F3AC0&width=435&lines=It's+your+call...;What+kind+of+dance;do+%22you%22+want+this+time%3F)](https://git.io/typing-svg)
 
 &emsp;&emsp; $\color{#FFB7D8}{info ~}$
