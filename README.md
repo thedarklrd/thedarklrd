@@ -25,4 +25,4 @@ $\color{#DFE8DF}{my ~}$ $\color{#CAC6DF}{info ~}$ $\color{#AF98DF}{is ~}$ $\colo
 
 &emsp;&emsp;&emsp;&emsp;&emsp; $\color{#98356D}{America}$ $\color{#632648}{server}$ 
 
-[![ezgif-com-video-to-gif-converter.gif](https://i.postimg.cc/ryHXrn3h/ezgif-com-video-to-gif-converter.gif)](https://postimg.cc/c6fbqmsY)
+[![ezgif-com-video-to-gif-converter-(1).gif](https://i.postimg.cc/13npzt6b/ezgif-com-video-to-gif-converter-(1).gif)](https://postimg.cc/w1ztf9wk)
