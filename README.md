@@ -1,8 +1,11 @@
-[![d444ac49e9eee144ad0f918307a31db2.jpg](https://i.postimg.cc/9QYJNLNS/d444ac49e9eee144ad0f918307a31db2.jpg)](https://postimg.cc/v4Dr4tyL)
+[![c378ee8e4c34cb4ce85b6fcfdd64e20b.jpg](https://i.postimg.cc/fLF96rrP/c378ee8e4c34cb4ce85b6fcfdd64e20b.jpg)](https://postimg.cc/bDxrn380)
 
-$\color{#777F96}\textsf{“Kiss of}$ $\color{#B43E34}\textsf{ death,}$ $\color{#777F96}\textsf{baby. You got }$ $\color{#777F96}\textsf{ your memory back.”}$
-<details>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{₄ₜₑₑₙ,}$ $\color{#ffffff}\textsf{ᴴᵉ/ᵀʰᵉʸ  }$ 
 
-  <summary></summary>
-  
+&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{ masc terms}$
+
+&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀/𝗶𝗻𝗳𝗼 𝗼𝗻 𝘀𝗽 }$
+
+[![tumblr-15e34c8d201504506efd4a3403d33a65-3fc9db12-500.jpg](https://i.postimg.cc/zv8jfBNn/tumblr-15e34c8d201504506efd4a3403d33a65-3fc9db12-500.jpg)](https://postimg.cc/R6pfsvNF)  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [⸊ဂဗ](https://theeeesunnnn.straw.page)
+[![Untitled339-20261216235337.png](https://i.postimg.cc/cLsmW6hd/Untitled339-20261216235337.png)](https://postimg.cc/zVcWSz4Q)
