@@ -10,4 +10,4 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [🌙](https://theeeesunnnn.straw.page)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [🌴](https://guns.lol/captaiinn) 🌈
-[![Untitled339-20261216235337.png](https://i.postimg.cc/cLsmW6hd/Untitled339-20261216235337.png)](https://postimg.cc/zVcWSz4Q)
+
