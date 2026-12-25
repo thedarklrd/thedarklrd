@@ -1,4 +1,4 @@
-[![Untitled20-20261225221027.png](https://i.postimg.cc/DzF6Jmp6/Untitled20-20261225221027.png)](https://postimg.cc/bZCk4YhS)
+[![Untitled20-20261225225133.png](https://i.postimg.cc/J7kGHKwW/Untitled20-20261225225133.png)](https://postimg.cc/JtR19N4T)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{₄ₜₑₑₙ,}$ $\color{#ffffff}\textsf{ᴴᵉ/ᵀʰᵉʸ  }$ 
 
