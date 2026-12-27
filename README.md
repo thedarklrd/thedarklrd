@@ -14,4 +14,4 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [🕳️](https://guns.lol/captaiinn) 
 
-making a prns.cc soon page ok
+making a prns.cc page soon.
