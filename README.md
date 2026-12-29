@@ -1,4 +1,4 @@
-&emsp;&emsp;&emsp;&emsp;&emsp; 𝗗𝗗𝗟𝗖 𝗳𝗮𝗻𝗱𝗼𝗺 𝗗𝗡𝗜
+&emsp;&emsp;&emsp;&emsp;&emsp; 𝗗𝗗𝗟𝗖 𝗳𝗮𝗻𝗱𝗼𝗺 𝙄𝙒𝘾  
 [![Untitled28-20261227150653.png](https://i.postimg.cc/zfHtrKRb/Untitled28-20261227150653.png)](https://postimg.cc/bG8H0Ggp)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{₄ₜₑₑₙ,}$ $\color{#ffffff}\textsf{ᴴᵉ/ᵀʰᵉʸ  }$ 
