@@ -7,8 +7,8 @@
 
 &emsp;&emsp;&emsp;&emsp; $\color{#ffffff}\textsf{𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝘀/𝗶𝗻𝗳𝗼 𝗼𝗻 𝘀𝗽 ˆ ⩌ ˆ}$
 
-&emsp;&emsp;&emsp;&emsp;&emsp; no heavy inspo pls.  
-&emsp;&emsp;&emsp;&emsp;&emsp;and no copying [sad] 
+&emsp;&emsp;&emsp;&emsp;&emsp; 𝙉𝙤 𝙝𝙚𝙖𝙫𝙮 𝙄𝙉𝙎𝙋𝙊  pls.  
+&emsp;&emsp;&emsp;&emsp;&emsp;and 𝙉𝙤 𝙘𝙤𝙥𝙮𝙞𝙣𝙜 [sad] 
 
 [![a799d4a116729d0f0c9fab70ce2cdf2a.jpg](https://i.postimg.cc/0ynxSgtZ/a799d4a116729d0f0c9fab70ce2cdf2a.jpg)](https://postimg.cc/Jss9wFCB)
 
